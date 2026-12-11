@@ -17,7 +17,10 @@
 <!-- Add 3–4 screenshots or a short GIF here: owner dashboard, member check-in, renewal alert, member app -->
 | Owner dashboard | Member check-in | Renewal alerts |
 |---|---|---|
-| _screenshot_ | _screenshot_ | _screenshot_ |
+| <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/01230f46-3c3d-4973-85d5-e9b4ac48237b" />
+ | <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/dbc8e598-5b01-466f-a92b-118854ce2c86" />
+ | <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2a2bc870-28aa-4d03-b70e-a7dbcf043eb1" />
+ |
 
 ## ❗ The Problem
 
